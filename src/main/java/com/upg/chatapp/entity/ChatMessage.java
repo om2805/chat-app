@@ -15,6 +15,7 @@ public class ChatMessage {
     private String sender;
     private MessageType type;
     private LocalDateTime dateTime;
+    private String room;
     public enum MessageType {
         CHAT,
         JOIN,

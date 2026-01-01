@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Chat</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.1/stomp.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>💬 Real-Time Chat</h1>
+        <div class="room-info" id="roomInfo">Connect to start chatting</div>
+    </div>
+
+    <div id="login-section">
+        <div class="input-group">
+            <label for="usernameInput">Your Name</label>
+            <input type="text" class="input-field" id="usernameInput" placeholder="Enter your name">
+        </div>
+
+        <div class="input-group">
+            <label for="roomInput">Room Name</label>
+            <input type="text" class="input-field" id="roomInput" placeholder="e.g., General, Tech, Random">
+        </div>
+
+        <button class="btn btn-primary" id="joinBtn">Join Chat Room</button>
+    </div>
+
+    <div id="chat-section">
+        <div id="chat-box"></div>
+
+        <div class="message-input-area">
+            <input type="text" id="messageInput" placeholder="Type your message..." disabled>
+            <button id="sendBtn" disabled>➤</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
